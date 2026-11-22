@@ -13,7 +13,9 @@ MAIL_SUBJECT = 'dane.gov.pl - check '
 REFDATE = (datetime.now() - timedelta(days=3)).strftime("%Y-%m-%d")
 
 resources = [
-    {"id": 40701, "name": "Ander - Osada Magdalenka"},
+    {"id": 43332, "name": "Ander - Osada Magdalenka I"},
+    {"id": 43333, "name": "Ander - Osada Magdalenka II"},
+    {"id": 43334, "name": "Ander - Osada Magdalenka III"},
     #{"id": 40704, "name": "Ander - Osada Dzbenin"},
     {"id": 40705, "name": "Ander - Osada Dzbenin 2"},
     {"id": 42029, "name": "Ander - Osada Dzbenin 4"},
