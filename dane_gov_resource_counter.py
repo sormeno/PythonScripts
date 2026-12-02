@@ -6,7 +6,7 @@ from lib.mail import *
 from lib.mail_config import MAIL_TO
 
 URLS = [
-    "https://vastbouw.pl/rcm/vastbouw_polska_2.xml",
+    "https://vastbouw.pl/rcm/vastbouw_polska_3.xml",
     "https://vastbouw.pl/rcm/vastbouw_poznan_2.xml",
     "https://hyrna.pl/rcm/hyrna.xml",
     "https://dane.innotechs.pl/rcm/OPEN_DEVELOPMENT.xml",
